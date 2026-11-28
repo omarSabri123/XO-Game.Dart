@@ -5,4 +5,5 @@ void main() {
         welcome();
         game_board();
         control();
+        //!تحديد البادئ
 }
