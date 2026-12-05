@@ -16,7 +16,7 @@ String? checkWinner(List board,int con){
                 ||board[0][2]== 'o'&&board[1][2] == 'o'&&board[2][2]=='o'
                 ||board[0][0]== 'o'&&board[1][1] == 'o'&&board[2][2]=='o'
                 ||board[0][2]== 'o'&&board[1][1] == 'o'&&board[2][0]=='o'){
-                      return '0';
+                      return 'o';
       }else{
           if(con == 9)return 'draw';
       }
