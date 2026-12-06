@@ -1,7 +1,6 @@
 import 'package:xo_game/Logic/Board_Initializer.dart';//استدعاء ملف دالة تخزين لوحة اللعب
 import 'package:xo_game/veiw/board_display.dart';//استدعاء ملف دالة عرض لوحة اللعب 
 import 'package:xo_game/Logic/turn_manager.dart';//دالة اللي بتقرر مين اللاعب اللي هيبدأ الاول 
-import 'package:xo_game/Logic/symbol_validator.dart';//استدعاء ملف الدالة اللي بتقرر مين الللي علىه الدور 
 import 'package:xo_game/veiw/turn_display.dart';//استدعاء ملف دالة عرض اللاعب الحالي 
 import 'package:xo_game/veiw/move_input.dart';//استدعاء ملف دالة طلب رقم من 1 الى 9 
 import 'package:xo_game/Logic/cell_validator.dart';//استدعاء ملف فحص الخانة 
